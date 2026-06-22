@@ -1,0 +1,13 @@
+# ─── Obsidian (local only — não versionar) ───
+.obsidian/
+
+# ─── OS / Editor ───
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.swp
+*~
+
+# ─── Cursor (opcional — manter skills versionadas) ───
+.cursor/.cache/
